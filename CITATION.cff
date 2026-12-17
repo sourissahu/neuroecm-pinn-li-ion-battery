@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "NeuroECM: Physics-Informed Neural Network fusion model for Li-ion battery equivalent circuit modelling"
+type: software
+repository-code: "https://github.com/sourissahu/neuroecm-pinn-li-ion-battery"
+authors:
+  - family-names: Sahu
+    given-names: Souris
+  - family-names: Acharya
+    given-names: Sirjan
+  - family-names: Dutt
+    given-names: Rashi
+  - family-names: Acharyya
+    given-names: Amit
+preferred-citation:
+  type: conference-paper
+  title: "NeuroECM: A Physics-Informed Neural Network Fusion Model for Equivalent Circuit Model of Li-ion Battery"
+  authors:
+    - family-names: Sahu
+      given-names: Souris
+    - family-names: Acharya
+      given-names: Sirjan
+    - family-names: Dutt
+      given-names: Rashi
+    - family-names: Acharyya
+      given-names: Amit
+  collection-title: "2025 23rd IEEE Interregional NEWCAS Conference (NEWCAS)"
+  year: 2025
+  doi: "10.1109/NEWCAS64648.2025.11106964"
