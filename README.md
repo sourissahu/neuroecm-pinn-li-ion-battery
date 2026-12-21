@@ -1,4 +1,5 @@
 # NeuroECM
+(ongoing research)
 
 **A physics-informed neural network fusion model for the equivalent circuit model (ECM) of a Li-ion battery.**
 
